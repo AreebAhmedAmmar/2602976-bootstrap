@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Areeb Ahmed Ammar (2602976) - CS Society Landing Page</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<body>
+  <!-- Hero Banner -->
+  <header class="bg-dark text-white py-5">
+    <div class="container py-3">
+      <p class="text-uppercase small text-info fw-semibold mb-2">Air University &bull; BSCS-I-A &bull; Roll # 2602976</p>
+      <h1 class="display-5 fw-bold mb-3">Areeb Ahmed Ammar &mdash; Computing &amp; Tech Society</h1>
+      <p class="lead text-light mb-4">
+        Responsive web design, hands-on coding sessions, and collaborative student projects built with Bootstrap 5.3.9.
+      </p>
+      <div class="d-flex flex-wrap gap-2">
+        <a href="#tracks" class="btn btn-primary btn-lg">Explore Tracks</a>
+        <a href="#schedule" class="btn btn-outline-light btn-lg">View Schedule</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container my-5">
+    <!-- Dismissible Alert -->
+    <div class="alert alert-success alert-dismissible fade show mb-5" role="alert">
+      <strong>Workshop Notice:</strong> Fall session registration is open for BSCS-I-A members.
+      <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+
+    <!-- Three Columns -->
+    <section id="tracks" class="mb-5">
+      <h2 class="h3 mb-4">Core Tracks</h2>
+      <div class="row g-4">
+        <div class="col-12 col-md-4">
+          <div class="p-4 border rounded-3 shadow-sm h-100 bg-light">
+            <h3 class="h5 text-primary">Web &amp; UI Foundations</h3>
+            <p class="mb-0">
+              Practice semantic HTML, responsive grids, spacing utilities, and clean layouts across mobile and desktop screens.
+            </p>
+          </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="p-4 border rounded-3 shadow-sm h-100 bg-light">
+            <h3 class="h5 text-success">Programming &amp; Logic</h3>
+            <p class="mb-0">
+              Build problem-solving speed and structured coding habits through weekly practice tasks and peer reviews.
+            </p>
+          </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="p-4 border rounded-3 shadow-sm h-100 bg-light">
+            <h3 class="h5 text-info">Version Control &amp; Demos</h3>
+            <p class="mb-0">
+              Organize project files cleanly and publish repositories with Git commits for every lab milestone.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Image Beside Text -->
+    <section class="row g-4 align-items-center mb-5 p-4 border rounded-3 bg-body-tertiary">
+      <div class="col-12 col-md-5">
+        <img src="photo1.jpg" alt="Society showcase image" class="img-fluid rounded-3 shadow-sm">
+      </div>
+      <div class="col-12 col-md-7">
+        <h2 class="h3 mb-2">Student Showcase by Areeb Ahmed Ammar</h2>
+        <p class="text-body-secondary mb-2">Roll # 2602976 &bull; Lab 11 Responsive Landing Page</p>
+        <p class="mb-3">
+          This section pairs a responsive image (<code>img-fluid</code>) alongside descriptive text so it stacks cleanly on narrow mobile viewports and sits side by side on tablet and desktop screens.
+        </p>
+        <button type="button" class="btn btn-primary">Join Society</button>
+        <button type="button" class="btn btn-outline-secondary ms-2">Learn More</button>
+      </div>
+    </section>
+
+    <!-- Table -->
+    <section id="schedule" class="mb-5">
+      <h2 class="h3 mb-3">Upcoming Events &amp; Lab Milestones</h2>
+      <div class="table-responsive">
+        <table class="table table-striped table-hover table-bordered align-middle">
+          <caption>Spring/Fall Computing Society Schedule</caption>
+          <thead class="table-dark">
+            <tr>
+              <th scope="col">Session</th>
+              <th scope="col">Topic</th>
+              <th scope="col">Format</th>
+              <th scope="col">Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Session 1</th>
+              <td>Git &amp; Repository Setup</td>
+              <td>Hands-on Lab</td>
+              <td><span class="badge text-bg-success">Completed</span></td>
+            </tr>
+            <tr class="table-warning">
+              <th scope="row">Session 2</th>
+              <td>Bootstrap 5.3 Grid &amp; Utilities</td>
+              <td>Workshop + Task</td>
+              <td><span class="badge text-bg-warning">Active</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Session 3</th>
+              <td>Responsive Mini-Project Showcase</td>
+              <td>Peer Demo</td>
+              <td><span class="badge text-bg-primary">Upcoming</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <p class="mb-0">Areeb Ahmed Ammar (Roll # 2602976) &bull; BSCS-I-A &bull; CS-181L Lab 11</p>
+      <p class="mb-0 text-secondary small">Built with Bootstrap 5.3.9</p>
+    </div>
+  </footer>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
